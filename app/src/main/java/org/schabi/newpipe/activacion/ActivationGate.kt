@@ -80,8 +80,8 @@ private fun validarCodigo(context: Context, codigo: String): String {
 
 private fun mensajePara(resultado: String): String = when (resultado) {
     "no_existe" -> "Ese código no existe. Revisá que esté bien escrito."
-    "vencido" -> "Tu código venció. Escribinos por WhatsApp para renovarlo."
-    "desactivado" -> "Este código está desactivado. Escribinos por WhatsApp."
+    "vencido" -> "Tu código venció. Contactanos para renovarlo."
+    "desactivado" -> "Este código está desactivado. Contactanos."
     "otro_dispositivo" -> "Este código ya se usa en otro celular."
     else -> "No se pudo validar. Revisá tu conexión e intentá de nuevo."
 }
@@ -214,16 +214,16 @@ class ActivationActivity : AppCompatActivity() {
         }
 
         val titulo = TextView(this).apply {
-            text = "VYBRA"
+            text = "VYBRA TUBE"
             setTextColor(Color.WHITE)
-            textSize = 40f
+            textSize = 32f
             gravity = Gravity.CENTER
             typeface = android.graphics.Typeface.DEFAULT_BOLD
         }
         root.addView(titulo)
 
         val subtitulo = TextView(this).apply {
-            text = "Ingresá el código de 8 dígitos que te pasamos por WhatsApp."
+            text = "Ingresá tu código de acceso de 8 dígitos."
             setTextColor(Color.rgb(230, 220, 255))
             textSize = 16f
             gravity = Gravity.CENTER
